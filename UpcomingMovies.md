@@ -1,4 +1,4 @@
-## Projeto iOS apresentando diversas proposta de arquitetura e desenvolvimento Swift
+## Projeto iOS apresentando propostas de arquitetura.
 
 Swift 5.1 
 iOS 10.3+ 
