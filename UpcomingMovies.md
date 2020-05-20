@@ -6,7 +6,7 @@ iOS 10.3+
 
 Architeture: 
 
-Coordinator
+[Coordinators](https://github.com/FelipeFMMobile/UpcomingMovies/wiki/Coordinator)
 
 ***
 
