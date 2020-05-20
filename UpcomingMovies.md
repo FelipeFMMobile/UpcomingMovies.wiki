@@ -1,8 +1,12 @@
-## Projeto iOS apresentando propostas de arquitetura.
+## Project Notes
 
 Swift 5.1 
 iOS 10.3+ 
 
+
+Architeture: 
+
+Coordinator
 
 ***
 
