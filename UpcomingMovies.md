@@ -12,8 +12,8 @@ Architeture:
 
 Integrations: 
 
-1. Firebase Carshlytics
-2. 
+1. Firebase Crashlytics
+2. Firebase Performance
 
 
 **Framework:** 
@@ -22,7 +22,6 @@ Integrations:
 * Forced StatusCode Success 200
 * Purpose: abstraction for Codable parse
 * TODO(s): Dynamic status code x codable models, flexibility erros response.
-
 
 
 
