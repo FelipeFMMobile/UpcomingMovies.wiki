@@ -17,4 +17,4 @@ Usage: AppCoordinator Protocol
 
 * Important is the extension protocol for `start` function, that `TransitionType` to define wich type is most aproprieated. The case `none` just bind the view to the navigation.
 
-* As the most iOS design pattern, a navigation is the base for view transitions. 
+* like the most iOS design pattern, a navigation is the base for view transitions. 
