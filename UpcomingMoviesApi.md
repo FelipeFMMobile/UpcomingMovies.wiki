@@ -6,7 +6,7 @@
 
 * Using native URLSession
 * Forced StatusCode Success 200
-* XCFramework Binary
+* XCFramework Binary - _with runscript to generate xcframework binary._
 * Contains Podspecs
 * TODO(s): Dynamic status code x codable models, flexibility erros response.
 
