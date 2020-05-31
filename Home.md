@@ -12,13 +12,14 @@ Architeture:
 
 ***
 
-Integrations: 
+**Integrations: **
 
 1. Firebase Crashlytics
 2. Firebase Performance
 
 
 **Framework:** 
+
 [UpcomingMoviesApi](https://github.com/FelipeFMMobile/UpcomingMovies/wiki/UpcomingMoviesApi)
 
 
