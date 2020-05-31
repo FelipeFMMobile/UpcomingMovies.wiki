@@ -17,11 +17,7 @@ Integrations:
 
 
 **Framework:** 
-### ****UpcomingMoviesApi****
-* Using native URLSession
-* Forced StatusCode Success 200
-* Purpose: abstraction for Codable parse
-* TODO(s): Dynamic status code x codable models, flexibility erros response.
+[UpcomingMoviesApi](https://github.com/FelipeFMMobile/UpcomingMovies/wiki/UpcomingMoviesApi)
 
 
 
