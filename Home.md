@@ -22,6 +22,9 @@ Architeture:
 
 [UpcomingMoviesApi](https://github.com/FelipeFMMobile/UpcomingMovies/wiki/UpcomingMoviesApi)
 
+**CI** 
+
+1. Bitrise https://app.bitrise.io/app/143a2abe7a76121d#/builds
 
 
 
