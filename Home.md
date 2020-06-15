@@ -12,7 +12,7 @@ Architeture:
 
 ***
 
-**Integrations: **
+**Integrations:**
 
 1. Firebase Crashlytics
 2. Firebase Performance
