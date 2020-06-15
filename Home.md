@@ -26,5 +26,7 @@ Architeture:
 
 1. Bitrise https://app.bitrise.io/app/143a2abe7a76121d#/builds
 
+**QualityOfCode:** 
 
+1. Sonar https://sonarcloud.io/dashboard?id=FelipeFMMobile_UpcomingMovies
 
